@@ -1,0 +1,69 @@
+// fastfetch :: тема SHODAN / TRI-OPTIMUM
+// Путь: ~/.config/fastfetch/config.jsonc
+//
+// Цвета заданы в формате truecolor "38;2;R;G;B", он работает во всех версиях.
+//   accent  #39FF14  38;2;57;255;20     неон: заголовок, логотип, ключи
+//   fg      #9BDC8B  38;2;155;220;139   основной текст
+//   dim     #245C2A  38;2;36;92;42      разделители, второй цвет логотипа
+//   comment #4A6B4D  38;2;74;107;77     подписи
+//   lime    #C6F31E  38;2;198;243;30    предупреждение, строка статуса
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+  "logo": {
+    "type": "auto",
+    "source": "FreeBSD",
+    "color": {
+      "1": "38;2;57;255;20",
+      "2": "38;2;36;92;42"
+    },
+    "padding": {
+      "top": 1,
+      "right": 3
+    }
+  },
+
+  "display": {
+    "separator": " :: ",
+    "color": {
+      "keys": "38;2;57;255;20",
+      "title": "38;2;57;255;20",
+      "separator": "38;2;36;92;42",
+      "output": "38;2;155;220;139"
+    }
+  },
+
+  "modules": [
+    {
+      "type": "custom",
+      "format": "SHODAN :: SYSTEMS ONLINE",
+      "outputColor": "38;2;57;255;20"
+    },
+    {
+      "type": "custom",
+      "format": "────────────────────────────",
+      "outputColor": "38;2;36;92;42"
+    },
+    { "type": "title", "key": "USER    " },
+    { "type": "kernel", "key": "KERNEL  " },
+    { "type": "uptime", "key": "UPTIME  " },
+    { "type": "shell", "key": "SHELL   " },
+    { "type": "wm", "key": "WM      " },
+    { "type": "terminal", "key": "TERM    " },
+    { "type": "cpu", "key": "CPU     " },
+    { "type": "custom", "key": "GPU     ", "format": "NVIDIA GeForce GTX 1660Ti" },
+    { "type": "memory", "key": "MEM     " },
+    { "type": "disk", "key": "DISK    " },
+    {
+      "type": "custom",
+      "format": "────────────────────────────",
+      "outputColor": "38;2;36;92;42"
+    },
+    {
+      "type": "colors",
+      "symbol": "block",
+      "paddingLeft": 0
+    },
+
+  ]
+}
